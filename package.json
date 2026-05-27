@@ -1,0 +1,29 @@
+{
+  "name": "create-dewatermark-example",
+  "version": "0.1.0",
+  "description": "Create a tiny DeWatermark.com API example project.",
+  "bin": {
+    "create-dewatermark-example": "bin/create-dewatermark-example.mjs"
+  },
+  "files": [
+    "bin",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "DeWatermark",
+    "DeWatermark.com",
+    "free dewatermark tool",
+    "AI dewatermark",
+    "watermark remover",
+    "image cleanup"
+  ],
+  "homepage": "https://dewatermark.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/generatedgallerybot/dewatermark-api-examples.git"
+  },
+  "license": "MIT",
+  "type": "module"
+}
